@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./github-banner.png" width="100%" alt="Harikrishna GitHub Banner"/>
+  <img src="https://github.com/harikrishnakolupula/harikrishnakolupula/blob/main/.github-banner.png.jpeg" width="100%" alt="Harikrishna GitHub Banner"/>
 </p>
 # 👋 Hi, I'm Harikrishna Kolupula
 
