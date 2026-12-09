@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Harikrishna GitHub Banner"/>
+</p>
 # 👋 Hi, I'm Harikrishna Kolupula
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00C9FF&center=true&vCenter=true&width=800&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Real-World+Applications;AI+%26+Technology+Enthusiast" />
