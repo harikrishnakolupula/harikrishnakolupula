@@ -1,3 +1,14 @@
+ &lt;p align="center"&gt;
+  &lt;img src="github-banner.png" width="100%" alt="Harikrishna GitHub Banner"/&gt;
+&lt;/p&gt;
+
+# 👋 Hi, I'm Harikrishna Kolupula
+
+&lt;p align="center"&gt;
+  &lt;img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=23&amp;pause=1000&amp;color=00C9FF&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Real-World+Applications;AI+%26+Technology+Enthusiast" /&gt;
+&lt;/p&gt;
+
+&lt;img src="https://capsule-render.vercel.app/api?type=rect&amp;color=gradient&amp;height=3" width="100%"/&gt;
 # 👋 Hi, I'm Harikrishna Kolupula
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00C9FF&center=true&vCenter=true&width=800&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;Building+Real-World+Applications;AI+%26+Technology+Enthusiast" />
