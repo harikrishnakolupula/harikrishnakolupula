@@ -58,7 +58,7 @@
 ### 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" width="80%"/>
+  <img src="https://streak-stats.demolab.com?user=https://github.com/harikrishnakolupula&theme=tokyonight&hide_border=true" width="80%"/>
 </p>
 
 ### 🤝 Connect With Me
